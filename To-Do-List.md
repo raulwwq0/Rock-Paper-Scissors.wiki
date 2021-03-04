@@ -1,5 +1,3 @@
-## To-Do list
-
 ### Original Game:
 - Create a Vue project ✅ 
 - Create Header and Footer components and apply their styles ✅ 
