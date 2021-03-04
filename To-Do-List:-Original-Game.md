@@ -10,5 +10,5 @@
 - Decide who win a round ✅
 - Create a 'Play Again' button that send you to Original Game component ✅
 - Make scoreboard works using Vuex ✅
-- Add animations at the end of a round
-- Make smooth transitions between components
+- Add animations at the end of a round 🔜 
+- Make smooth transitions between components 🔜 
